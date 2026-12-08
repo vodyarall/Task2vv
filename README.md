@@ -48,3 +48,38 @@
 <img width="1067" height="377" alt="image" src="https://github.com/user-attachments/assets/4af24529-836b-4a1d-854d-707c86851e2e" />
 Результат:
 <img width="1761" height="837" alt="image" src="https://github.com/user-attachments/assets/db002beb-f4a8-45ba-bd44-2c20bf94cab0" />
+
+Тема 6-7: 25-36
+<img width="1062" height="888" alt="image" src="https://github.com/user-attachments/assets/341dc915-5da1-489e-a656-62572e80db4a" />
+<img width="1082" height="792" alt="image" src="https://github.com/user-attachments/assets/1c11ccc9-e20c-4d26-81b3-7ed52383df04" />
+<img width="1053" height="862" alt="image" src="https://github.com/user-attachments/assets/a0867985-fe8a-49b9-a80d-6c8945348f0f" />
+<img width="1053" height="846" alt="image" src="https://github.com/user-attachments/assets/0538ecfa-a7c6-43a5-b1d6-f8ad30aac54f" />
+<img width="1068" height="843" alt="image" src="https://github.com/user-attachments/assets/7722cccf-e50c-4632-a527-815e6e552b8b" />
+<img width="1078" height="797" alt="image" src="https://github.com/user-attachments/assets/d9befcd7-e837-490b-8585-b97f2eb3274d" />
+<img width="1073" height="808" alt="image" src="https://github.com/user-attachments/assets/87262ca0-1ff1-40a2-bf18-c72be9b1bd08" />
+<img width="1080" height="850" alt="image" src="https://github.com/user-attachments/assets/ca802a47-672d-487b-9eeb-f3b539ffab36" />
+<img width="1067" height="836" alt="image" src="https://github.com/user-attachments/assets/dbca4637-9d27-449c-8490-a4f882d24ac0" />
+<img width="1082" height="835" alt="image" src="https://github.com/user-attachments/assets/e4b276af-43ed-41c1-a6f3-264b5ae306dc" />
+<img width="1078" height="832" alt="image" src="https://github.com/user-attachments/assets/42fdbf90-605a-4a39-a7b4-c03b03a35f6d" />
+<img width="1072" height="851" alt="image" src="https://github.com/user-attachments/assets/070330fb-6437-42e2-bbe6-82218d1ffd36" />
+<img width="1057" height="851" alt="image" src="https://github.com/user-attachments/assets/4785f255-1d01-439e-ad2b-2bc0924adff4" />
+<img width="1077" height="801" alt="image" src="https://github.com/user-attachments/assets/d2dd618c-cbd9-4a86-8c3f-9ebbae06a29f" />
+<img width="1063" height="822" alt="image" src="https://github.com/user-attachments/assets/a0ed4285-6518-4b48-96e3-c1f2b4cf4b50" />
+<img width="1047" height="826" alt="image" src="https://github.com/user-attachments/assets/148aaf3d-b179-4102-b44a-462227db0a1d" />
+<img width="1072" height="825" alt="image" src="https://github.com/user-attachments/assets/d81abbf9-d301-45f7-97b6-bef9bc41f429" />
+<img width="1072" height="847" alt="image" src="https://github.com/user-attachments/assets/51cdfe46-a651-4f05-8cb1-f1046d9ccd6a" />
+<img width="1072" height="857" alt="image" src="https://github.com/user-attachments/assets/ef0ec9de-61db-476b-a184-582b51357287" />
+<img width="1068" height="842" alt="image" src="https://github.com/user-attachments/assets/c3c7d0e0-c908-428c-ad83-a023b4900b64" />
+<img width="1056" height="823" alt="image" src="https://github.com/user-attachments/assets/eebc6b19-02e0-40a3-8ad6-89cd99ca6351" />
+<img width="1072" height="826" alt="image" src="https://github.com/user-attachments/assets/a3fa6b8d-04cf-4bfb-aa48-5a8339f97f33" />
+<img width="1068" height="832" alt="image" src="https://github.com/user-attachments/assets/b01dd36f-4991-4031-b8b2-933d3fec7549" />
+<img width="1080" height="827" alt="image" src="https://github.com/user-attachments/assets/bd5e3cfc-323f-4f75-ace2-5e47682422aa" />
+<img width="1085" height="830" alt="image" src="https://github.com/user-attachments/assets/87fc073c-d1ac-49ab-8395-89181da68e91" />
+<img width="1053" height="835" alt="image" src="https://github.com/user-attachments/assets/887064ee-d08d-4c4d-b39c-96e0b1d49bb5" />
+<img width="1095" height="477" alt="image" src="https://github.com/user-attachments/assets/bc80efdc-b2fc-4564-b3ea-4219169c6bfc" />
+Результат:
+<img width="1742" height="828" alt="image" src="https://github.com/user-attachments/assets/a463b2a7-0015-4ff5-865c-482c5811c274" />
+<img width="1738" height="661" alt="image" src="https://github.com/user-attachments/assets/27d801c6-8ee6-45fe-aa0d-071868a7bb24" />
+
+Тема 8-9:
+
