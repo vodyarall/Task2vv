@@ -18,6 +18,8 @@
 <img width="1036" height="862" alt="image" src="https://github.com/user-attachments/assets/c7e83d12-5725-407b-903f-9f636a544a07" />
 <img width="1030" height="846" alt="image" src="https://github.com/user-attachments/assets/45d13c2d-e8aa-4945-8b45-172dc74fe3c9" />
 <img width="967" height="281" alt="image" src="https://github.com/user-attachments/assets/19fb773d-d6e3-455e-bb9c-54a42c65a8b5" />
+<img width="1027" height="802" alt="image" src="https://github.com/user-attachments/assets/a7c03d3d-1fba-461f-ab3a-4bc4d8e42871" />
+<img width="1032" height="825" alt="image" src="https://github.com/user-attachments/assets/e490013f-87eb-4ff2-bffa-d2aa5ad076f4" />
 Результат:
 <img width="1786" height="555" alt="image" src="https://github.com/user-attachments/assets/9ca15d9f-c68d-42b5-b288-77658c40534e" />
 <img width="1806" height="218" alt="image" src="https://github.com/user-attachments/assets/7add3f23-bffa-4b3d-877b-9020a60d5cb4" />
