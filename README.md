@@ -174,4 +174,9 @@
 Результат:
 <img width="1703" height="822" alt="image" src="https://github.com/user-attachments/assets/4daad199-3fd2-4639-999d-86314001f7c5" />
 <img width="1742" height="605" alt="image" src="https://github.com/user-attachments/assets/97942526-0f8c-443e-9d6f-fdf51a9a5210" />
+<img width="1062" height="830" alt="image" src="https://github.com/user-attachments/assets/14a11bfe-a7fa-4a0c-8561-191b27a13951" />
+<img width="1087" height="792" alt="image" src="https://github.com/user-attachments/assets/037f8e8d-4fda-409f-aca5-8461323a6cfe" />
+<img width="1061" height="783" alt="image" src="https://github.com/user-attachments/assets/1f415a54-3e6d-45d0-88eb-c70d56c75982" />
+<img width="1077" height="796" alt="image" src="https://github.com/user-attachments/assets/70e37e63-9155-4bb2-836b-a55a3527a61a" />
+<img width="1802" height="245" alt="image" src="https://github.com/user-attachments/assets/5b685e1a-4ad7-44c8-9edd-728e164175f7" />
 
