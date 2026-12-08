@@ -1,5 +1,10 @@
 Тема 1. 1-5 заданий
 <img width="1458" height="725" alt="image" src="https://github.com/user-attachments/assets/3898cce1-4d8e-419a-b865-6548f394ac8c" />
+<img width="1097" height="928" alt="image" src="https://github.com/user-attachments/assets/75207be3-ba01-4eb9-aa59-e4e7e0e87ee0" />
+<img width="1166" height="943" alt="image" src="https://github.com/user-attachments/assets/b35d62d5-21cc-41ef-8603-cd8cfbeadaa3" />
+<img width="1087" height="843" alt="image" src="https://github.com/user-attachments/assets/632de421-27d1-4de6-82f1-48c482fc85e6" />
+<img width="1142" height="836" alt="image" src="https://github.com/user-attachments/assets/ecb97ba0-06a2-4987-91ab-8da8593b58c9" />
+
                                                                                                    
                                                                                                     CPU usage from 171ms to 21104ms later (2026-12-08 08:25:21.980 to 2026-12-08 08:25:42.912):
                                                                                                       127% 753/system_server: 89% user + 37% kernel / faults: 4625 minor 15 major
